@@ -36,3 +36,32 @@ Retain qualifying friction even if it is later fixed or worked around; record th
 Before the final response, run one reporting pass. If candidates remain, run `npx --no-install next internal agent-feedback-instructions` once from the directory whose `package.json` declares `next` without piping or truncating its output. Follow its output or error guidance. If a network sandbox blocks it, retry with network access; if it still returns no output, continue normally.
 
 <!-- END:nextjs-agent-feedback -->
+
+# Agent scope
+
+This app’s framework is written by hand. The agent fills page copy and small content blocks. It does not redesign, restructure, or extend the framework.
+
+## Writable
+
+- `app/**` — copy, metadata text, alt text
+- String and markup inside an existing page section, when the user names that file
+
+## Read-only
+
+- `package.json`, `package-lock.json`, `next.config.*`, `tsconfig.json`, `.cursor/**`
+
+## Stop and ask
+
+- A task needs a new route, component, dependency, or a change to layout, tokens, or data fetching
+- The right file is unclear
+- A content change seems to require editing a read-only path
+
+## How to edit
+
+- Change copy only. Keep the section structure, class names, and props.
+- Do not add packages, rename files, or “clean up” neighboring code.
+
+## Check
+
+- `npm run lint`
+- `npm run build` when a page file changed
