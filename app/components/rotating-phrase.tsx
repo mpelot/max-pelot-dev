@@ -43,20 +43,22 @@ export function RotatingPhrase() {
   return (
     <>
       <span aria-hidden="true" className="whitespace-nowrap">
-        <span className="relative inline-block h-[1.15em] overflow-hidden align-baseline leading-[1.15]">
+        <span className="relative inline-block align-baseline leading-[1.4]">
           <span className="invisible whitespace-nowrap">{phrases[0]}</span>
-          <span
-            className={`absolute inset-x-0 top-0 ${animate ? "transition-transform ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none" : ""}`}
-            style={{
-              transform: `translateY(calc(${reducedMotion ? 0 : index} * -1.15em))`,
-              transitionDuration: animate ? `${easeMs}ms` : "0ms",
-            }}
-          >
-            {track.map((item, itemIndex) => (
-              <span key={`${item}-${itemIndex}`} className="block h-[1.15em]">
-                {item}
-              </span>
-            ))}
+          <span className="absolute inset-x-0 top-0 h-[1.4em] overflow-hidden">
+            <span
+              className={`block ${animate ? "transition-transform ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none" : ""}`}
+              style={{
+                transform: `translateY(calc(${reducedMotion ? 0 : index} * -1.4em))`,
+                transitionDuration: animate ? `${easeMs}ms` : "0ms",
+              }}
+            >
+              {track.map((item, itemIndex) => (
+                <span key={`${item}-${itemIndex}`} className="block h-[1.4em]">
+                  {item}
+                </span>
+              ))}
+            </span>
           </span>
         </span>
       </span>
