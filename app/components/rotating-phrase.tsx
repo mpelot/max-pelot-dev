@@ -43,7 +43,6 @@ export function RotatingPhrase() {
   return (
     <>
       <span aria-hidden="true" className="whitespace-nowrap">
-        [
         <span className="relative inline-block h-[1.15em] overflow-hidden align-baseline leading-[1.15]">
           <span className="invisible whitespace-nowrap">{phrases[0]}</span>
           <span
@@ -60,7 +59,6 @@ export function RotatingPhrase() {
             ))}
           </span>
         </span>
-        ]
       </span>
       <span className="sr-only" aria-live="polite">
         {phrase}

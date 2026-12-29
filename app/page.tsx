@@ -4,21 +4,18 @@ import { RotatingPhrase } from "./components/rotating-phrase";
 export default function Home() {
   return (
     <main className="relative min-h-svh overflow-hidden bg-black">
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-b from-[#1b1e50] to-black"
-      />
       <Image
-        src="/hero.png"
+        src="/hero.jpg"
         alt="Max Pelot working at a laptop"
-        fill
+        width={1024}
+        height={768}
         preload
         fetchPriority="high"
-        sizes="100vw"
-        className="object-cover object-[70%_center]"
+        sizes="134vh"
+        className="absolute top-0 right-0 h-svh w-auto max-w-none max-[720px]:translate-x-[56vw]"
       />
-      <div className="relative z-10 flex min-h-svh flex-col px-6 pt-[18vh] sm:px-[59px] sm:pt-[26vh]">
-        <h1 className="font-display text-[clamp(1.7rem,5.5vw,4rem)] leading-[1.05] font-extrabold text-white">
+      <div className="relative z-10 flex min-h-svh flex-col px-6 pt-[18vh] sm:px-32 sm:pt-[26vh]">
+        <h1 className="font-display text-[clamp(1.7rem,5.5vw,3.5rem)] leading-[1.2] font-extrabold text-white">
           <span className="block">Professional websites,</span>
           <span className="block">hassle free.</span>
         </h1>
