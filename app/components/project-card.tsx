@@ -84,7 +84,7 @@ export function ProjectCard({
   const { title, date, image, tags, summary, bullets, links = [] } = project;
 
   return (
-    <article className="glass-pill grid gap-8 rounded-[48px] px-6 py-8 md:p-10 lg:grid-cols-[minmax(0,280px)_minmax(0,1fr)] xl:grid-cols-[minmax(0,334px)_minmax(0,1fr)] xl:gap-14 xl:p-12">
+    <article className="glass-pill grid gap-8 rounded-[24px] px-6 py-8 md:p-10 lg:grid-cols-[minmax(0,280px)_minmax(0,1fr)] xl:grid-cols-[minmax(0,334px)_minmax(0,1fr)] xl:gap-14 xl:p-12">
       <div>
         <h2 className="font-display text-[clamp(1.75rem,3vw,2.25rem)] font-bold leading-9 text-white">
           {title}

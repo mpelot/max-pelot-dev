@@ -46,7 +46,7 @@ function ServiceCard({
   points: readonly { lead: string; text: string }[];
 }) {
   return (
-    <article className="glass-pill rounded-[48px] px-6 py-8 md:px-8 md:py-10">
+    <article className="glass-pill rounded-[24px] px-6 py-8 md:px-8 md:py-10">
       <h2 className="font-display text-[clamp(1.5rem,3vw,2rem)] font-semibold leading-9 text-white">
         {title}
       </h2>

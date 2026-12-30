@@ -17,7 +17,7 @@ export default function ContactPage() {
         <p className="mt-6 max-w-[640px] text-xl leading-[30px] text-white">
           Tell me about your project. I’ll respond as soon as I can.
         </p>
-        <div className="glass-pill mt-12 max-w-[640px] rounded-[48px] px-6 py-8 md:px-10 md:py-10">
+        <div className="glass-pill mt-12 max-w-[640px] rounded-[24px] px-6 py-8 md:px-10 md:py-10">
           <ContactForm />
         </div>
       </div>
