@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { RotatingPhrase } from "./components/rotating-phrase";
+import Link from "next/link"; 
 
 export default function Home() {
   return (
@@ -22,6 +23,14 @@ export default function Home() {
         <p className="mt-10 font-display text-[clamp(1.35rem,2.6vw,2rem)] leading-none font-medium text-[#e3e3e3] sm:mt-16">
           Built for <RotatingPhrase />
         </p>
+        <div className="mt-16">
+          <Link
+            href="/services"
+            className="glass-pill glass-pill-light inline-flex h-12 w-[248px] items-center justify-center rounded-full text-xl font-medium text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          >
+            Explore Services
+          </Link>
+        </div>
       </div>
     </main>
   );

@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 
 const phrases = ["Business Owners", "Bloggers", "Artists", "Contractors"];
-const holdMs = 2200;
+const holdMs = 1000;
 const easeMs = 450;
 
 export function RotatingPhrase() {
