@@ -33,13 +33,16 @@ export default function AboutPage() {
               from a robust and maintainable codebase, to the usable and
               delightful design.
             </p>
-            <button
-              type="button"
-              className="mt-8 inline-flex h-12 items-center gap-3 rounded-[21px] bg-[#b8b8b833] px-6 text-xl font-semibold text-white"
+            <a
+              href="/Max_Pelot_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Resume (opens in a new tab)"
+              className="mt-8 inline-flex h-12 items-center gap-3 rounded-[21px] bg-[#b8b8b833] px-6 text-xl font-semibold text-white transition-colors hover:bg-[#b8b8b866] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
             >
               View Resume
               <Image src="/external-link.svg" alt="" width={23} height={23} />
-            </button>
+            </a>
           </div>
         </section>
 
