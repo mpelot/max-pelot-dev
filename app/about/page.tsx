@@ -12,7 +12,7 @@ export default function AboutPage() {
     <main className="relative bg-black">
       <div className="pointer-events-none absolute inset-x-0 top-0 h-[1024px] bg-gradient-to-b from-[#1b1e50] to-black" />
       <div className="relative mx-auto flex w-full max-w-[1440px] flex-col px-6 pb-24 pt-32 sm:px-[105px] sm:pt-44">
-        <section className="flex flex-col items-center gap-10 md:flex-row md:items-start md:gap-10">
+        <section className="flex flex-col items-center gap-10 md:flex-row md:m-auto md:items-start md:items-center md:gap-10">
           <Image
             src="/about-portrait.jpg"
             alt="Max Pelot"
